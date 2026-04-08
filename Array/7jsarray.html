@@ -1,0 +1,37 @@
+<html>
+       <head>
+               <title>Array enter &add</title>
+         </head>
+                   <body>
+
+
+                                <script>
+
+var x, y, sum, count, avg;
+
+sum=0;
+count=0;
+
+
+ x=parseInt(prompt("enter number of array size"));
+ 
+
+y=new Array(x);
+
+for(i=0; i<y.length; i++)
+{
+  y[i]=parseInt(prompt("enter number"));
+
+sum=sum+y[i];
+count++;
+
+}
+document.write("all numer in array "+y+"<br>");
+avg=sum/count;
+document.write("average of all array number "+avg);
+
+
+                   </script>
+
+                  </body>
+</html>

@@ -1,0 +1,28 @@
+<html>
+       <head>
+               <title>	</title>
+         </head>
+                   <body>
+
+Cats<input type="checkbox" name="animal"  value="Cats"/>
+Dogs<input type="checkbox" name="animal"  value="Dogs"/>
+<p id="demo"> click the button to check all checkboxes  </p>
+<input type="button" onclick="boxer()"  value="try it"/>
+
+                  <script>
+
+function boxer()
+{
+   var x= document.getElementsByName("animal"); 
+   
+for(var i=0;  i<x.length; i++)
+           { 
+               if(x[i].type=="checkbox")
+                 {
+                     x[i].checked=true;
+                    } 
+            }
+}
+</script>
+                  </body>
+</html>

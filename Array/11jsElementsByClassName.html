@@ -1,0 +1,36 @@
+<html>
+       <head>
+               <title> class name	</title>
+         </head>
+                   <body class="example">
+<div class="example">
+<p > This is a P elements- first  </p>
+<p> This is a P elements- second  </p>
+<p> This is a P elements- third </p>
+
+</div>
+<input type="button" onclick="clickcolor()" value="change style" />
+
+                       <script>
+
+var y=["lime","red","aqua","teal"];
+function clickcolor()
+{
+        var x=document.getElementsByClassName("example");
+      x[0].innerHTML="hi welcome";
+
+      for(var i=0; i<x.length; i++)
+    {
+      x[i].style.backgroundColor =y[i];
+     }
+//var z=document.getElementsByClassName("rrta");
+//z[0].style.backgroundColor =y[3];
+
+
+}
+
+
+
+</script>
+                  </body>
+</html>

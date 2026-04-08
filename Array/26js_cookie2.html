@@ -1,0 +1,23 @@
+<html>
+       <head>
+               <title>cookie	</title>
+         </head>
+                   <body>
+<p id="para"></p>
+
+                  <script>
+
+document.cookie="username=sajid";
+document.cookie="age=21";
+document.cookie="country=india";
+
+var cookie=document.cookie.split(",");
+for(i=0; i<cookie.legth; i++);
+{
+document.getElementById("para").innerHTML+="<br/>"+cookie[i];
+}
+
+
+</script>
+</body>
+</html>

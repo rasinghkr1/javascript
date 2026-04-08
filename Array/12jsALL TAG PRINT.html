@@ -1,0 +1,33 @@
+<html>
+       <head>
+               <title> tag name	</title>
+         </head>
+                   <body>
+
+<p>  </p>
+<h1>   </h1>
+<h6>  </h6>
+<p id="inrd">  </p>
+                       <script>
+
+
+function clickcolor()
+
+{
+        var x=document.getElementsByTagName("*");
+    z=" ";
+      for(var i=0; i<x.length; i++)
+    {
+   
+  z=z+x[i].tagName;
+//document.write("<br>");
+document.getElementById("inrd").innerHTML=z;
+     }
+}
+
+clickcolor();
+
+
+</script>
+                  </body>
+</html>
