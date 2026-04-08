@@ -1,0 +1,47 @@
+<html>
+<head>
+<style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        .error { color: red; font-size: 0.9em; }
+        input { display: block; margin-bottom: 10px; padding: 8px; width: 250px; }
+        button { padding: 10px 15px; }
+</style>
+
+                <script>
+
+function validate()
+{
+   if(document.form1.one.value=="")
+    { 
+       alert("please enter your name")
+      document.form1.one.focus();
+             return false;
+    }
+ else if(document.form1.two.value=="")
+        {
+           alert("please enter your password")
+      document.form1.two.focus();
+             return false;
+       }
+    else
+           {
+            return true;
+         }
+}
+
+               </script>
+
+</head>
+<body>
+
+<form name="form1" onsubmit="validate()" >
+user name<input type="text" name="one"/><br>
+ 
+Password<input type="text" name="two"/><br>
+ 
+<button type="submit" name="three" value="SUBMIT"/> submit</button>
+
+</form>
+
+</body>
+</html>

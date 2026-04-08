@@ -1,0 +1,29 @@
+<html>
+<head>
+<title>hello</title>
+</head>
+<body>
+
+<script>
+function myaddition()
+{
+var x,y,z, x1, y1;
+x=document.getElementById("one").value;
+y=document.getElementById("two").value;
+x1=parseInt(x);
+y1=parseInt(y);
+z=x1+y1;
+document.getElementById("three").value=z;
+}
+</script>
+
+<form name="form1">
+
+enter first number :<input type="text" id="one"/><br>
+enter second number :<input type="text" id="two"/><br>
+Result:<input type="text" id="three"><br>
+<input type="button" value="add" onclick="myaddition();"/><br>
+
+</form>
+</body>
+</html>

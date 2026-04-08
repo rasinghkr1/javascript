@@ -1,0 +1,109 @@
+<html>
+<head>
+<style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+      
+        input { display: block; margin-bottom: 10px; padding: 8px; width: 250px; }
+        button { padding: 10px 15px; }
+</style>
+
+        
+
+</head>
+<body>
+
+<form name="form1" onsubmit="validate()" >
+user name<input type="text" name="one"/><br>
+ 
+Password<input type="text" name="two"/> (password=4 character, one capital, one small, one digit mandatory)<br>
+ 
+<button type="submit" name="three" value="SUBMIT"/> submit</button>
+
+</form>
+
+
+
+        <script>
+
+function validate()
+{
+   if(document.form1.one.value=="")
+    { 
+       alert("please enter your name")
+      document.form1.one.focus();
+             return false;
+    }
+ else if(document.form1.two.value=="")
+        {
+           alert("please enter your password")
+      document.form1.two.focus();
+             return false;
+       }
+// PASSWORD LENGHTH AND CHARACTER U/L.
+    else
+           {
+                var passwLe=false, smallLe= false, capitalLe=false, number=false;
+    charcount=0;
+                 var x=document.form1.two.value;
+
+                     if(x.length>=8)
+                       {
+                           passwLe=true;
+                       }
+                   for(i=0;i<x.length;i++)
+                     {
+                         if(x[i]>'a' && x[i]<'z')
+                           {
+                                    charcount++;
+
+                                     if(charcount==4)
+                                    {
+
+                                     smallLe= true;
+                                      break;
+
+                                 }
+
+
+                             }
+                     }
+                          
+                    for(i=0;i<x.length;i++)
+                     {
+                       if(x[i]>'A' && x[i]<'Z')
+                           {
+                               capitalLe= true;
+                                 break;
+                             }
+                     }
+
+                    for(i=0;i<x.length;i++)
+                     {
+                       if(x[i]>'0' && x[i]<'9')
+                           {
+                               number= true;
+                                 break;
+                             }
+                     }
+
+              if((passwLe==true) && (smallLe==true) && (capitalLe==true) && (number==true))
+                  {
+
+                       return true;
+                   }
+else  
+               {
+              alert("Please enter correct password");
+
+             return false;
+                }
+
+
+            }
+
+}
+
+               </script>
+
+</body>
+</html>

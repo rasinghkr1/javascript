@@ -1,0 +1,37 @@
+<html>
+<body>
+<form>
+<input type="text" name="perfect" id="one"  >
+<input type="button" value="check" onclick="prnumber();" >
+
+</form>
+<p id="two"> </p>
+
+<script>
+ var x, sum, y;
+sum=0;
+
+function  prnumber()
+{
+  y=parseInt(document.getElementById("one").value);
+
+   for(x=1;x<y;x++)
+  {
+   if(y%x==0)
+     {
+          sum=sum+x;
+      }
+
+  }
+       if(sum==y)
+
+    { document.getElementById("two").innerHTML="YES "+y;   }
+
+    else {document.getElementById("two").innerHTML="Not "+y;  }
+
+}
+
+//prnumber();
+</script>
+</body>
+</html>
