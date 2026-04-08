@@ -1,0 +1,34 @@
+<html>
+<body>
+<script>
+
+var rem, num, div, temp;
+
+num=128;
+
+temp=num; 
+
+div=0;
+while(num>0)
+   {
+
+     rem=num%10;
+
+    div=div*10+rem;
+
+     num=Math.floor(num/10);
+     }
+         if(temp==div)
+ {
+
+ document.write(temp+"polidrom");
+}
+else
+{
+   document.write(temp+" not polidrom");
+}
+
+
+</script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+
+<html>
+<body>
+
+<title>  3 and 4 multiple and find average  </title>
+<p>   3 and 4 multiple and find average</p>
+<script>
+
+
+var x, count3, sum3, count4, sum4, avg3, avg4;
+count3=0;
+sum3=0;
+count4=0;
+sum4=0;
+for(x=1; x<=100; x++)
+{
+    if(x%3==0)
+   {
+     sum3=sum3+x;
+   count3++;
+
+}
+     if(x%4==0)
+     {
+        sum4=sum4+x;
+          count4++;
+     
+    }
+}
+avg3=sum3/count3;
+avg4=sum4/count4;
+
+document.write("average of 3 ="+avg3+"<br>");
+document.write("average of 4 ="+avg4+"<br>");
+
+</script>
+</body>
+</html>
